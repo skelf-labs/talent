@@ -1,8 +1,8 @@
 # Skelf Labs talent
 
-A hub of talent for frontier research engineering: people whose work on GPU kernel correctness and RL environments is already public.
+A hub of talent for frontier research engineering: people whose work on GPU kernel correctness, hardware-aware systems and RL environments is already public.
 
-Everyone listed here has had at least one pull request merged in a public [skelf-labs](https://github.com/skelf-labs) repository: a GPU-less correctness oracle for deep-learning kernels ([gpuemu](https://github.com/skelf-labs/gpuemu)) and the kernel corpus behind its papers ([gpuemu-corpus](https://github.com/skelf-labs/gpuemu-corpus)), and procedural operations-research tasks with solver-checked verifiers for RL and evaluation ([opsgym](https://github.com/skelf-labs/opsgym)), in Rust and Python. Each page says what the person can do for you, whether they're available, and links the pull requests they got merged, so you can read the work before you get in touch.
+Everyone listed here has had at least one pull request merged in a public [skelf-labs](https://github.com/skelf-labs) repository: a GPU-less correctness oracle for deep-learning kernels ([gpuemu](https://github.com/skelf-labs/gpuemu)) and the kernel corpus behind its papers ([gpuemu-corpus](https://github.com/skelf-labs/gpuemu-corpus)), a NUMA-first runtime for latency-critical Rust ([numaperf](https://github.com/skelf-labs/numaperf)), and procedural operations-research tasks with solver-checked verifiers for RL and evaluation ([opsgym](https://github.com/skelf-labs/opsgym)), in Rust and Python. Each page says what the person can do for you, whether they're available, and links the pull requests they got merged, so you can read the work before you get in touch.
 
 **Hiring or looking for help?** Browse the directory below and contact people through the links on their page, or [post a role](https://github.com/skelf-labs/talent/issues/new?template=role.yml).
 
