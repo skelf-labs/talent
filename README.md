@@ -11,7 +11,9 @@ Everyone listed here has had at least one pull request merged in a public [skelf
 ## Directory
 
 <!-- directory:start -->
-_No entries yet. Be the first: see [how to add yourself](JOINING.md)._
+| | Who | What they do | Availability | Areas | Merged PRs |
+|---|---|---|---|---|---|
+| <img src="https://github.com/ShashankS1011.png?size=96" width="40" height="40" alt="ShashankS1011"> | [Shashank Singh](people/shashanks1011.md) · [@ShashankS1011](https://github.com/ShashankS1011)<br>India, UTC+5:30 | Android &amp; Systems Engineer specializing in native mobile architecture and automated testing | Open to offers<br>contract, consulting, full-time · remote | Android, Java, Kotlin, Python, Systems | [3](https://github.com/search?q=org%3Askelf-labs+is%3Apublic+is%3Apr+is%3Amerged+author%3AShashankS1011&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
