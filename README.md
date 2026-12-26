@@ -14,6 +14,7 @@ Everyone listed here has had at least one pull request merged in a public [skelf
 | | Who | What they do | Availability | Areas | Merged PRs |
 |---|---|---|---|---|---|
 | <img src="https://github.com/ShashankS1011.png?size=96" width="40" height="40" alt="ShashankS1011"> | [Shashank Singh](people/shashanks1011.md) · [@ShashankS1011](https://github.com/ShashankS1011)<br>India, UTC+5:30 | Android &amp; Systems Engineer specializing in native mobile architecture and automated testing | Open to offers<br>contract, consulting, full-time · remote | Android, Java, Kotlin, Python, Systems | [3](https://github.com/search?q=org%3Askelf-labs+is%3Apublic+is%3Apr+is%3Amerged+author%3AShashankS1011&type=pullrequests) |
+| <img src="https://github.com/sapeyasapeya-create.png?size=96" width="40" height="40" alt="sapeyasapeya-create"> | [Sophonie Sapeya Kanedja](people/sapeyasapeya-create.md) · [@sapeyasapeya-create](https://github.com/sapeyasapeya-create)<br>Ottawa, Canada, UTC-5 | DevOps and software engineer, Salesforce administrator in training | Open to offers<br>full-time, contract · remote | DevOps, JavaScript, Java, Salesforce, accessibility, documentation | [2](https://github.com/search?q=org%3Askelf-labs+is%3Apublic+is%3Apr+is%3Amerged+author%3Asapeyasapeya-create&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
